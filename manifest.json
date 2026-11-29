@@ -15,13 +15,13 @@
   "prefer_related_applications": false,
   "icons": [
     {
-      "src": "/islam-agent-backend/icon-192.png",
+      "src": "/islam-agent-backend/icon_192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/islam-agent-backend/icon-192.png",
+      "src": "/islam-agent-backend/icon_192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
