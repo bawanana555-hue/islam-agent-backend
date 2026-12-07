@@ -1369,7 +1369,7 @@ window.closeModal = function(id) {
             } catch (e) {
                 hideTyping();
                 const fallback = reponseMCPFormatee || (typeof processLocalRAGQuery === 'function' ? await processLocalRAGQuery(question) : '');
-                return '⚠️ **L\'IA en ligne est temporairement indisponible.** Réponse locale :\n\n' + fallback;
+                return '⚠️ **L\'IA en ligne est temporairement indisponible** (' + e.message + '). Réponse locale :\n\n' + fallback;
             }
         }
         if (reponseMCPFormatee) return reponseMCPFormatee;
